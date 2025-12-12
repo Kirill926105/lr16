@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Обработка продаж</title>
+</head>
+<body>
+    <h1>Загрузка файла продаж</h1>
+    
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        Файл Excel (.xlsx): <input type="file" name="excel_file" required><br><br>
+        Минимальная сумма: <input type="number" name="min_sum" value="10000" required> руб.<br><br>
+        <input type="submit" value="Обработать">
+    </form>
+    
+    <h3>Инструкция:</h3>
+    <ul>
+        <li>Файл должен содержать колонки: Дата, Менеджер, Сумма сделки</li>
+        <li>Результат: файл с фильтрацией и расчетом бонусов</li>
+    </ul>
+</body>
+</html>
